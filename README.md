@@ -16,6 +16,8 @@
   <a href="https://npmjs.com/package/pencere"><img src="https://img.shields.io/npm/dm/pencere?style=flat&colorA=18181B&colorB=F0DB4F" alt="npm downloads"></a>
   <a href="https://bundlephobia.com/result?p=pencere"><img src="https://img.shields.io/bundlephobia/minzip/pencere?style=flat&colorA=18181B&colorB=F0DB4F" alt="bundle size"></a>
   <a href="https://github.com/productdevbook/pencere/blob/main/LICENSE"><img src="https://img.shields.io/github/license/productdevbook/pencere?style=flat&colorA=18181B&colorB=F0DB4F" alt="license"></a>
+  <br><br>
+  <a href="https://namespace.so/github-actions/?utm_source=oss&utm_campaign=productdevbook_pencere"><img alt="CI powered by Namespace" src="https://namespace.so/oss/badge.svg" height="28" /></a>
 </p>
 
 > [!IMPORTANT]
@@ -688,5 +690,3 @@ drew direct inspiration from while designing this library:
 ## License
 
 MIT © [productdevbook](https://github.com/productdevbook)
-
-<a href="https://namespace.so/github-actions/?utm_source=oss&utm_campaign=productdevbook_pencere"><img alt="CI powered by Namespace" src="https://namespace.so/oss/badge.svg" height="28" /></a>
